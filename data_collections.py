@@ -21,3 +21,23 @@ print(f"Pāra skaitļi: {even_numbers}")
 print(f"Pirmie 3: {numbers[:3]}")
 print(f"Pēdējie 2: {numbers[-2:]}")
 print(f"Katrs otrais: {numbers[::2]}")
+print("\n--- Vārdnīcas ---")
+
+studenti = {
+    "Anna": 85,
+    "Jānis": 72,
+    "Līga": 95
+}
+studenti["Pēteris"] = 88
+studenti["Jānis"] = 75
+
+for name, grade in studenti.items():
+    print(f"{name}: {grade}")
+
+best_name = ""
+best_grade = 0
+for name, grade in studenti.items():
+    if grade > best_grade:
+        best_grade = grade
+        best_name = name
+print(f"Labākais students: {best_name} ({best_grade})")
